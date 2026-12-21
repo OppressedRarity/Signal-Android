@@ -22,10 +22,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Build debug APK
-        run: ./gradlew assembleDebug
+        run: ./gradlew assemblePlayProdDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
           name: signal-debug
-          path: app/build/outputs/apk/debug/*.apk
+          path: app/build/outputs/apk/playProd/debug/*.apk
